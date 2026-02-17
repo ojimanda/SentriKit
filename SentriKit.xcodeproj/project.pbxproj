@@ -6,6 +6,20 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B9BDA4652F44473300E2506F /* libSentriKit.a in Frameworks */ = {isa = PBXBuildFile; fileRef = B91E81F52F443FA400C1FD88 /* libSentriKit.a */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B9BDA4662F44473300E2506F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B91E81ED2F443FA400C1FD88 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B91E81F42F443FA400C1FD88;
+			remoteInfo = SentriKit;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXCopyFilesBuildPhase section */
 		B91E81F32F443FA400C1FD88 /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
@@ -20,12 +34,19 @@
 
 /* Begin PBXFileReference section */
 		B91E81F52F443FA400C1FD88 /* libSentriKit.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libSentriKit.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		B9BDA3E82F44431800E2506F /* SentriKit.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = SentriKit.xcodeproj; sourceTree = "<group>"; };
+		B9BDA4612F44473300E2506F /* SentriKitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SentriKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		B91E81F72F443FA400C1FD88 /* SentriKit */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = SentriKit;
+			sourceTree = "<group>";
+		};
+		B9BDA4622F44473300E2506F /* SentriKitTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SentriKitTests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -38,6 +59,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B9BDA45E2F44473300E2506F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B9BDA4652F44473300E2506F /* libSentriKit.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -45,6 +74,7 @@
 			isa = PBXGroup;
 			children = (
 				B91E81F72F443FA400C1FD88 /* SentriKit */,
+				B9BDA4622F44473300E2506F /* SentriKitTests */,
 				B91E81F62F443FA400C1FD88 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -53,7 +83,13 @@
 			isa = PBXGroup;
 			children = (
 				B91E81F52F443FA400C1FD88 /* libSentriKit.a */,
+				B9BDA4612F44473300E2506F /* SentriKitTests.xctest */,
 			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B9BDA3EA2F44431800E2506F /* Products */ = {
+			isa = PBXGroup;
 			name = Products;
 			sourceTree = "<group>";
 		};
@@ -82,6 +118,29 @@
 			productReference = B91E81F52F443FA400C1FD88 /* libSentriKit.a */;
 			productType = "com.apple.product-type.library.static";
 		};
+		B9BDA4602F44473300E2506F /* SentriKitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B9BDA4682F44473300E2506F /* Build configuration list for PBXNativeTarget "SentriKitTests" */;
+			buildPhases = (
+				B9BDA45D2F44473300E2506F /* Sources */,
+				B9BDA45E2F44473300E2506F /* Frameworks */,
+				B9BDA45F2F44473300E2506F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B9BDA4672F44473300E2506F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B9BDA4622F44473300E2506F /* SentriKitTests */,
+			);
+			name = SentriKitTests;
+			packageProductDependencies = (
+			);
+			productName = SentriKitTests;
+			productReference = B9BDA4612F44473300E2506F /* SentriKitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -93,6 +152,9 @@
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
 					B91E81F42F443FA400C1FD88 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					B9BDA4602F44473300E2506F = {
 						CreatedOnToolsVersion = 26.0.1;
 					};
 				};
@@ -109,12 +171,29 @@
 			preferredProjectObjectVersion = 77;
 			productRefGroup = B91E81F62F443FA400C1FD88 /* Products */;
 			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = B9BDA3EA2F44431800E2506F /* Products */;
+					ProjectRef = B9BDA3E82F44431800E2506F /* SentriKit.xcodeproj */;
+				},
+			);
 			projectRoot = "";
 			targets = (
 				B91E81F42F443FA400C1FD88 /* SentriKit */,
+				B9BDA4602F44473300E2506F /* SentriKitTests */,
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B9BDA45F2F44473300E2506F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		B91E81F12F443FA400C1FD88 /* Sources */ = {
@@ -124,7 +203,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B9BDA45D2F44473300E2506F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B9BDA4672F44473300E2506F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B91E81F42F443FA400C1FD88 /* SentriKit */;
+			targetProxy = B9BDA4662F44473300E2506F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		B91E81FA2F443FA400C1FD88 /* Debug */ = {
@@ -180,7 +274,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -238,7 +332,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -278,6 +372,46 @@
 			};
 			name = Release;
 		};
+		B9BDA4692F44473300E2506F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Z5CTNMQMC3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = id.yozi.SentriKitTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B9BDA46A2F44473300E2506F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Z5CTNMQMC3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = id.yozi.SentriKitTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -295,6 +429,15 @@
 			buildConfigurations = (
 				B91E81FD2F443FA400C1FD88 /* Debug */,
 				B91E81FE2F443FA400C1FD88 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B9BDA4682F44473300E2506F /* Build configuration list for PBXNativeTarget "SentriKitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9BDA4692F44473300E2506F /* Debug */,
+				B9BDA46A2F44473300E2506F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
