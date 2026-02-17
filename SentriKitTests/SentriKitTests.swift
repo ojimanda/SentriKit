@@ -6,7 +6,7 @@
 //
 
 import XCTest
-@testable import SentriKit
+@testable import SentriKitMonitor
 
 final class SentriKitTests: XCTestCase {
     final class MockMonitor: Monitor {

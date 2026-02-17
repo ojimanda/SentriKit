@@ -51,6 +51,22 @@ If this repo is already published:
 3. Select version/branch
 4. Add product: `SentriKitMonitor`
 
+## App Requirements
+
+Use these minimum requirements when integrating into another app:
+
+- Minimum iOS: `13.0`
+- Minimum macOS (for package support): `10.15`
+- Swift tools version: `5.9` (from `Package.swift`)
+- Recommended Swift language in app: `Swift 5.9+`
+- Recommended Xcode: `Xcode 15+`
+
+Notes:
+- Main runtime target is iOS app integration.
+- Phone call monitoring relies on Apple APIs available on iOS / Mac Catalyst only.
+- Screen capture monitoring relies on UIKit availability.
+- Network monitoring uses `Network.framework`.
+
 ## Usage in App
 
 ### 1. Setup Bridge
